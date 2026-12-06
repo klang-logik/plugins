@@ -13,6 +13,8 @@ Professional plugins and tools for AV control and integration — across platfor
 |---|---|---|
 | Note Taker | Timecode-synced show notes — live browser clock synced to Q-SYS | [Latest](https://github.com/klang-logik/plugins/releases?q=note-taker) |
 | Surround Panner | Immersive object-based panning for REAPER — web UI drives a DBAP panner live | [Latest](https://github.com/klang-logik/plugins/releases?q=surround-panner) |
+| AH dLive Control | Q-SYS plugin for Allen & Heath dLive — faders, mutes, DCAs, scenes and channel names over MIDI/TCP, console stays master | [Latest](https://github.com/klang-logik/plugins/releases?q=ah-dlive) |
+| AH SQ Control | Q-SYS plugin for Allen & Heath SQ-5 / SQ-6 / SQ-7 / SQ Rack — 14-bit faders, mutes, DCAs, mute groups and scene recall, console stays master | [Latest](https://github.com/klang-logik/plugins/releases?q=ah-sq) |
 
 ## How to Download
 
